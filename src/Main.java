@@ -52,12 +52,11 @@ public class Main {
                     System.out.println("> " + student + ": " + status);
                 }
             }
-            //THIS IS SO THAT THE USER CAN PUT WHO THEY WANT TO SIGN IN AND WE TAKE THAT NAME AND
-            //CHANGE THE STATUS TO TRUE (STATUS HAS ALREADY BEEN DEFINED
+            //THIS IS SO THAT THE USER CAN PUT WHO THEY WANT TO SIGN IN AND WE TAKE THAT NAME
             else if (choice.equals("sign")) {
                 System.out.print("> ");
                 String studentName = scanner.nextLine();
-
+                //CHECKS FOR THE STUDENT'S NAME IN THE HASHMAP AND CHANGES THE BOOL TO TRUE INSTEAD OF FALSE
                 if (students.containsKey(studentName)) {
                     students.put(studentName, true);
                 }
